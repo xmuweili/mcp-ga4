@@ -1,0 +1,24 @@
+{
+  "name": "mcp-ga4",
+  "version": "1.0.0",
+  "description": "MCP server for querying Google Analytics 4 (GA4) data via the GA4 Data API. Works with Claude Code, Cursor, and any MCP client.",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "mcp-ga4": "./index.js"
+  },
+  "keywords": [
+    "mcp",
+    "google-analytics",
+    "ga4",
+    "firebase-analytics",
+    "claude-code",
+    "model-context-protocol"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@google-analytics/data": "^4.8.0",
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "google-auth-library": "^9.15.1"
+  }
+}
